@@ -1,0 +1,29 @@
+[package]
+name = "zinorexa"
+version = "0.1.0"
+description = "Offline Linux command-management desktop app"
+authors = ["Aditya Yadav <282606742+zeyorem-git@users.noreply.github.com>"]
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/zeyorem-git/zinorexa"
+edition = "2021"
+
+[lib]
+name = "zinorexa_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+todo = "deny"
+unimplemented = "deny"
+dbg_macro = "deny"

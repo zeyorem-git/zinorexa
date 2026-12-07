@@ -1,0 +1,38 @@
+# Rust / Cargo
+/target/
+/src-tauri/target/
+/src-tauri/gen/schemas/
+**/*.rs.bk
+
+# Node / Frontend
+/node_modules/
+/dist/
+/.svelte-kit/
+/build/
+*.tsbuildinfo
+
+# Development sandbox & local temp files
+/.dev-home/
+/.tmp/
+
+# Environment & secrets
+.env
+.env.*
+*.gpg
+*.asc
+*.key
+*.pem
+*.p12
+
+# Playwright & test artifacts
+/e2e/.playwright-browsers/
+/playwright-report/
+/test-results/
+/coverage/
+
+# Logs & editor temp files
+*.log
+.DS_Store
+*~
+*.swp
+*.swo
